@@ -1,0 +1,5 @@
+{
+  "name": "SRT to Text/Docx Converter",
+  "description": "A modern, glassmorphism-styled tool to convert SRT subtitle files into plain text or Word documents.",
+  "requestFramePermissions": []
+}
